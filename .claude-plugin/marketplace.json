@@ -1,0 +1,16 @@
+{
+  "name": "johnnyraw69-claude",
+  "owner": { "name": "johnnyraw69" },
+  "plugins": [
+    {
+      "name": "prompt-upgrade",
+      "source": "./prompt-upgrade-mod",
+      "description": "Rewrites your prompt to be clearer and better structured before it reaches the model, preserving your intent."
+    },
+    {
+      "name": "gh-reverse-engineer",
+      "source": "./gh-reverse-engineer-mod",
+      "description": "Slash command to reverse-engineer any GitHub repo: map its structure, architecture, data flow, and key modules, then write up a report."
+    }
+  ]
+}

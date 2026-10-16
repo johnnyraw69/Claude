@@ -1,0 +1,6 @@
+{
+  "name": "gh-reverse-engineer",
+  "version": "0.1.0",
+  "description": "Slash command to reverse-engineer any GitHub repo: map its structure, architecture, data flow, and key modules, then write up a report.",
+  "author": { "name": "johnorr100" }
+}

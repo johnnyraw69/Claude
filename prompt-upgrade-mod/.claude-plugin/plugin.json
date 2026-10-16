@@ -1,0 +1,6 @@
+{
+  "name": "prompt-upgrade",
+  "version": "0.1.0",
+  "description": "Rewrites your prompt to be clearer and better structured before it reaches the model, preserving your intent.",
+  "author": { "name": "johnorr100" }
+}
